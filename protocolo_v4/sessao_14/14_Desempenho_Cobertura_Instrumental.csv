@@ -1,0 +1,281 @@
+Modelo,Fold,Classe,Padrao_conhecido_na_classe,Janelas,Pocos,Recall
+Dummy,1,0,False,872,1,0.0
+Dummy,1,0,True,77200,8,0.0
+Dummy,1,2,False,26,2,0.0
+Dummy,1,2,True,2,1,0.0
+Dummy,1,4,True,15838,1,0.0
+Dummy,1,8,False,111,1,0.0
+Dummy,1,8,True,574,1,0.0
+Dummy,1,102,False,86,2,0.0
+Dummy,1,102,True,101,1,0.0
+Dummy,1,107,True,830,1,1.0
+Dummy,1,108,False,5433,1,0.0
+Dummy,1,108,True,11977,1,0.0
+Dummy,1,109,True,260,2,0.0
+Dummy,2,0,False,10756,2,1.0
+Dummy,2,0,True,10439,8,1.0
+Dummy,2,2,True,13,1,0.0
+Dummy,2,4,False,2952,1,0.0
+Dummy,2,4,True,4,1,0.0
+Dummy,2,8,False,245,3,0.0
+Dummy,2,8,True,171,1,0.0
+Dummy,2,102,True,115,1,0.0
+Dummy,2,107,False,27241,1,0.0
+Dummy,2,108,False,26103,3,0.0
+Dummy,2,108,True,1714,1,0.0
+Dummy,2,109,True,1375,1,0.0
+Dummy,3,0,True,39137,9,1.0
+Dummy,3,2,True,258,1,0.0
+Dummy,3,4,False,1417,1,0.0
+Dummy,3,8,False,755,1,0.0
+Dummy,3,102,True,1099,1,0.0
+Dummy,3,107,False,4,1,0.0
+Dummy,3,107,True,52864,1,0.0
+Dummy,3,108,False,11897,1,0.0
+Dummy,3,109,False,292,1,0.0
+Dummy,3,109,True,1830,2,0.0
+Regressao Logistica,1,0,False,872,1,0.0
+Regressao Logistica,1,0,True,77200,8,0.9753367875647668
+Regressao Logistica,1,2,False,26,2,0.0
+Regressao Logistica,1,2,True,2,1,0.0
+Regressao Logistica,1,4,True,15838,1,0.0
+Regressao Logistica,1,8,False,111,1,0.0
+Regressao Logistica,1,8,True,574,1,0.04529616724738676
+Regressao Logistica,1,102,False,86,2,0.0
+Regressao Logistica,1,102,True,101,1,0.9900990099009901
+Regressao Logistica,1,107,True,830,1,0.9674698795180723
+Regressao Logistica,1,108,False,5433,1,0.9968709736793668
+Regressao Logistica,1,108,True,11977,1,0.0010019203473323871
+Regressao Logistica,1,109,True,260,2,0.9884615384615385
+Regressao Logistica,2,0,False,10756,2,0.2755671253253998
+Regressao Logistica,2,0,True,10439,8,0.6830156145224638
+Regressao Logistica,2,2,True,13,1,0.46153846153846156
+Regressao Logistica,2,4,False,2952,1,0.0010162601626016261
+Regressao Logistica,2,4,True,4,1,1.0
+Regressao Logistica,2,8,False,245,3,0.19183673469387755
+Regressao Logistica,2,8,True,171,1,0.0
+Regressao Logistica,2,102,True,115,1,0.991304347826087
+Regressao Logistica,2,107,False,27241,1,0.0
+Regressao Logistica,2,108,False,26103,3,0.1556526069800406
+Regressao Logistica,2,108,True,1714,1,1.0
+Regressao Logistica,2,109,True,1375,1,0.004363636363636364
+Regressao Logistica,3,0,True,39137,9,0.39535477936479546
+Regressao Logistica,3,2,True,258,1,0.0
+Regressao Logistica,3,4,False,1417,1,0.01058574453069866
+Regressao Logistica,3,8,False,755,1,0.0
+Regressao Logistica,3,102,True,1099,1,0.7452229299363057
+Regressao Logistica,3,107,False,4,1,0.0
+Regressao Logistica,3,107,True,52864,1,0.0
+Regressao Logistica,3,108,False,11897,1,8.405480373203328e-05
+Regressao Logistica,3,109,False,292,1,0.0
+Regressao Logistica,3,109,True,1830,2,0.2278688524590164
+KNN,1,0,False,872,1,0.9942660550458715
+KNN,1,0,True,77200,8,0.7738471502590674
+KNN,1,2,False,26,2,0.0
+KNN,1,2,True,2,1,0.0
+KNN,1,4,True,15838,1,0.0
+KNN,1,8,False,111,1,0.018018018018018018
+KNN,1,8,True,574,1,0.23344947735191637
+KNN,1,102,False,86,2,0.7674418604651163
+KNN,1,102,True,101,1,0.9405940594059405
+KNN,1,107,True,830,1,0.0
+KNN,1,108,False,5433,1,0.053561568194367755
+KNN,1,108,True,11977,1,0.8143107622943976
+KNN,1,109,True,260,2,0.05
+KNN,2,0,False,10756,2,0.9592785422089997
+KNN,2,0,True,10439,8,0.9086119360091963
+KNN,2,2,True,13,1,0.0
+KNN,2,4,False,2952,1,0.0
+KNN,2,4,True,4,1,0.0
+KNN,2,8,False,245,3,0.0
+KNN,2,8,True,171,1,0.0
+KNN,2,102,True,115,1,0.991304347826087
+KNN,2,107,False,27241,1,0.17268088543005028
+KNN,2,108,False,26103,3,0.0023368961422058766
+KNN,2,108,True,1714,1,0.7176196032672112
+KNN,2,109,True,1375,1,0.03418181818181818
+KNN,3,0,True,39137,9,0.2785088279633084
+KNN,3,2,True,258,1,0.9961240310077519
+KNN,3,4,False,1417,1,0.0
+KNN,3,8,False,755,1,0.005298013245033113
+KNN,3,102,True,1099,1,0.7779799818016379
+KNN,3,107,False,4,1,0.0
+KNN,3,107,True,52864,1,0.0
+KNN,3,108,False,11897,1,0.0012608220559804993
+KNN,3,109,False,292,1,0.0
+KNN,3,109,True,1830,2,0.9568306010928962
+Random Forest,1,0,False,872,1,1.0
+Random Forest,1,0,True,77200,8,0.996800518134715
+Random Forest,1,2,False,26,2,0.0
+Random Forest,1,2,True,2,1,0.0
+Random Forest,1,4,True,15838,1,0.0
+Random Forest,1,8,False,111,1,0.0
+Random Forest,1,8,True,574,1,0.1289198606271777
+Random Forest,1,102,False,86,2,0.0
+Random Forest,1,102,True,101,1,0.26732673267326734
+Random Forest,1,107,True,830,1,0.0
+Random Forest,1,108,False,5433,1,0.4001472482974416
+Random Forest,1,108,True,11977,1,0.9994990398263338
+Random Forest,1,109,True,260,2,0.0
+Random Forest,2,0,False,10756,2,0.281889178133135
+Random Forest,2,0,True,10439,8,0.9998084107673149
+Random Forest,2,2,True,13,1,0.0
+Random Forest,2,4,False,2952,1,0.0
+Random Forest,2,4,True,4,1,0.0
+Random Forest,2,8,False,245,3,0.0326530612244898
+Random Forest,2,8,True,171,1,0.0
+Random Forest,2,102,True,115,1,1.0
+Random Forest,2,107,False,27241,1,0.0
+Random Forest,2,108,False,26103,3,0.7064322108569896
+Random Forest,2,108,True,1714,1,0.8938156359393232
+Random Forest,2,109,True,1375,1,0.0014545454545454545
+Random Forest,3,0,True,39137,9,0.5217824564989652
+Random Forest,3,2,True,258,1,0.0
+Random Forest,3,4,False,1417,1,0.0
+Random Forest,3,8,False,755,1,0.0
+Random Forest,3,102,True,1099,1,0.9818016378525932
+Random Forest,3,107,False,4,1,0.0
+Random Forest,3,107,True,52864,1,0.0
+Random Forest,3,108,False,11897,1,0.0007564932335882995
+Random Forest,3,109,False,292,1,0.4280821917808219
+Random Forest,3,109,True,1830,2,0.020218579234972677
+XGBoost,1,0,False,872,1,0.573394495412844
+XGBoost,1,0,True,77200,8,0.7220336787564767
+XGBoost,1,2,False,26,2,0.0
+XGBoost,1,2,True,2,1,0.0
+XGBoost,1,4,True,15838,1,0.0
+XGBoost,1,8,False,111,1,0.0
+XGBoost,1,8,True,574,1,0.05226480836236934
+XGBoost,1,102,False,86,2,0.0
+XGBoost,1,102,True,101,1,0.9702970297029703
+XGBoost,1,107,True,830,1,0.0
+XGBoost,1,108,False,5433,1,0.5282532670715995
+XGBoost,1,108,True,11977,1,0.9982466393921683
+XGBoost,1,109,True,260,2,0.0038461538461538464
+XGBoost,2,0,False,10756,2,0.8041093343250278
+XGBoost,2,0,True,10439,8,0.889453012740684
+XGBoost,2,2,True,13,1,0.0
+XGBoost,2,4,False,2952,1,0.00033875338753387534
+XGBoost,2,4,True,4,1,0.0
+XGBoost,2,8,False,245,3,0.04897959183673469
+XGBoost,2,8,True,171,1,0.0
+XGBoost,2,102,True,115,1,1.0
+XGBoost,2,107,False,27241,1,0.0
+XGBoost,2,108,False,26103,3,0.030992606213845152
+XGBoost,2,108,True,1714,1,0.9865810968494749
+XGBoost,2,109,True,1375,1,0.0
+XGBoost,3,0,True,39137,9,0.7985537981960804
+XGBoost,3,2,True,258,1,0.0
+XGBoost,3,4,False,1417,1,0.7981651376146789
+XGBoost,3,8,False,755,1,0.0
+XGBoost,3,102,True,1099,1,0.7543221110100091
+XGBoost,3,107,False,4,1,0.0
+XGBoost,3,107,True,52864,1,0.017384231234866827
+XGBoost,3,108,False,11897,1,0.9230057997814575
+XGBoost,3,109,False,292,1,0.0
+XGBoost,3,109,True,1830,2,0.016939890710382512
+LR Ponderada,1,0,False,872,1,0.0
+LR Ponderada,1,0,True,77200,8,0.9838730569948186
+LR Ponderada,1,2,False,26,2,0.0
+LR Ponderada,1,2,True,2,1,0.0
+LR Ponderada,1,4,True,15838,1,0.0
+LR Ponderada,1,8,False,111,1,0.0
+LR Ponderada,1,8,True,574,1,0.1794425087108014
+LR Ponderada,1,102,False,86,2,0.03488372093023256
+LR Ponderada,1,102,True,101,1,0.9801980198019802
+LR Ponderada,1,107,True,830,1,0.0
+LR Ponderada,1,108,False,5433,1,1.0
+LR Ponderada,1,108,True,11977,1,0.0
+LR Ponderada,1,109,True,260,2,0.9923076923076923
+LR Ponderada,2,0,False,10756,2,0.7169021941242097
+LR Ponderada,2,0,True,10439,8,0.6138519015231344
+LR Ponderada,2,2,True,13,1,0.38461538461538464
+LR Ponderada,2,4,False,2952,1,0.008468834688346883
+LR Ponderada,2,4,True,4,1,1.0
+LR Ponderada,2,8,False,245,3,0.24489795918367346
+LR Ponderada,2,8,True,171,1,0.017543859649122806
+LR Ponderada,2,102,True,115,1,1.0
+LR Ponderada,2,107,False,27241,1,0.0
+LR Ponderada,2,108,False,26103,3,0.0018005593226832165
+LR Ponderada,2,108,True,1714,1,0.5956826137689615
+LR Ponderada,2,109,True,1375,1,0.9992727272727273
+LR Ponderada,3,0,True,39137,9,0.3031146996448374
+LR Ponderada,3,2,True,258,1,0.0
+LR Ponderada,3,4,False,1417,1,0.0
+LR Ponderada,3,8,False,755,1,0.1456953642384106
+LR Ponderada,3,102,True,1099,1,0.9171974522292994
+LR Ponderada,3,107,False,4,1,0.0
+LR Ponderada,3,107,True,52864,1,0.0
+LR Ponderada,3,108,False,11897,1,0.0
+LR Ponderada,3,109,False,292,1,0.0
+LR Ponderada,3,109,True,1830,2,0.8693989071038252
+RF Ponderado,1,0,False,872,1,1.0
+RF Ponderado,1,0,True,77200,8,0.9330569948186529
+RF Ponderado,1,2,False,26,2,0.0
+RF Ponderado,1,2,True,2,1,0.5
+RF Ponderado,1,4,True,15838,1,0.0
+RF Ponderado,1,8,False,111,1,0.0
+RF Ponderado,1,8,True,574,1,0.0
+RF Ponderado,1,102,False,86,2,0.0
+RF Ponderado,1,102,True,101,1,0.6138613861386139
+RF Ponderado,1,107,True,830,1,0.0
+RF Ponderado,1,108,False,5433,1,0.40272409350266886
+RF Ponderado,1,108,True,11977,1,0.9999165066377222
+RF Ponderado,1,109,True,260,2,0.057692307692307696
+RF Ponderado,2,0,False,10756,2,0.2423763480847899
+RF Ponderado,2,0,True,10439,8,1.0
+RF Ponderado,2,2,True,13,1,0.0
+RF Ponderado,2,4,False,2952,1,0.0
+RF Ponderado,2,4,True,4,1,0.0
+RF Ponderado,2,8,False,245,3,0.0
+RF Ponderado,2,8,True,171,1,0.0
+RF Ponderado,2,102,True,115,1,1.0
+RF Ponderado,2,107,False,27241,1,0.0
+RF Ponderado,2,108,False,26103,3,0.6578554189173659
+RF Ponderado,2,108,True,1714,1,0.9165694282380397
+RF Ponderado,2,109,True,1375,1,0.0
+RF Ponderado,3,0,True,39137,9,0.40204921174336306
+RF Ponderado,3,2,True,258,1,0.0
+RF Ponderado,3,4,False,1417,1,0.0
+RF Ponderado,3,8,False,755,1,0.0
+RF Ponderado,3,102,True,1099,1,0.7115559599636033
+RF Ponderado,3,107,False,4,1,0.0
+RF Ponderado,3,107,True,52864,1,0.0
+RF Ponderado,3,108,False,11897,1,0.0009246028410523662
+RF Ponderado,3,109,False,292,1,0.0
+RF Ponderado,3,109,True,1830,2,0.0
+XGBoost Ponderado,1,0,False,872,1,1.0
+XGBoost Ponderado,1,0,True,77200,8,0.9955440414507772
+XGBoost Ponderado,1,2,False,26,2,0.0
+XGBoost Ponderado,1,2,True,2,1,0.0
+XGBoost Ponderado,1,4,True,15838,1,0.0
+XGBoost Ponderado,1,8,False,111,1,0.0
+XGBoost Ponderado,1,8,True,574,1,0.04006968641114982
+XGBoost Ponderado,1,102,False,86,2,0.0
+XGBoost Ponderado,1,102,True,101,1,1.0
+XGBoost Ponderado,1,107,True,830,1,0.0
+XGBoost Ponderado,1,108,False,5433,1,0.7062396466040861
+XGBoost Ponderado,1,108,True,11977,1,0.9824663939216832
+XGBoost Ponderado,1,109,True,260,2,0.27692307692307694
+XGBoost Ponderado,2,0,False,10756,2,0.6720899962811454
+XGBoost Ponderado,2,0,True,10439,8,0.9995210269182871
+XGBoost Ponderado,2,2,True,13,1,0.0
+XGBoost Ponderado,2,4,False,2952,1,0.0
+XGBoost Ponderado,2,4,True,4,1,0.0
+XGBoost Ponderado,2,8,False,245,3,0.0
+XGBoost Ponderado,2,8,True,171,1,0.0
+XGBoost Ponderado,2,102,True,115,1,1.0
+XGBoost Ponderado,2,107,False,27241,1,0.0
+XGBoost Ponderado,2,108,False,26103,3,0.18116691568019003
+XGBoost Ponderado,2,108,True,1714,1,0.956242707117853
+XGBoost Ponderado,2,109,True,1375,1,0.0
+XGBoost Ponderado,3,0,True,39137,9,0.5166211002376268
+XGBoost Ponderado,3,2,True,258,1,0.0
+XGBoost Ponderado,3,4,False,1417,1,0.7600564573041637
+XGBoost Ponderado,3,8,False,755,1,0.0
+XGBoost Ponderado,3,102,True,1099,1,0.7770700636942676
+XGBoost Ponderado,3,107,False,4,1,0.0
+XGBoost Ponderado,3,107,True,52864,1,0.0
+XGBoost Ponderado,3,108,False,11897,1,0.9232579641926536
+XGBoost Ponderado,3,109,False,292,1,0.3972602739726027
+XGBoost Ponderado,3,109,True,1830,2,0.08797814207650273

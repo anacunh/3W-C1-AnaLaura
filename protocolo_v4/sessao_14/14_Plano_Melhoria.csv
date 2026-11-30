@@ -1,0 +1,18 @@
+ID,Sessao,Experimento,Status
+M01,15,Auditoria dos sinais e valores extremos,Planejado
+M02,15,Engenharia de atributos relativos e temporais,Planejado
+M03,15,Normalizacao robusta sem vazamento temporal,Planejado
+M04,15,Ponderacao moderada e limitada por poco,Planejado
+M05,15,"Comparacao dos cenarios A, B e C",Planejado
+M06,15,Classificacao binaria independente,Planejado
+M07,15,Classificacao hierarquica,Planejado
+M08,15,Otimizacao controlada de hiperparametros,Planejado
+M09,16,"CNN 1D, LSTM e InceptionTime",Planejado
+M10,16,Early Stopping e curvas de aprendizagem,Planejado
+M11,16,Auditoria das redes e predicoes,Planejado
+M12,17,SHAP e interpretabilidade convencional,Planejado
+M13,17,Mapas de saliencia temporal por sensor,Planejado
+M14,17,Integrated Gradients e Grad-CAM 1D,Planejado
+M15,18,Dados sinteticos e robustez instrumental,Planejado
+M16,18,"Calibracao, incerteza e sensibilidade",Planejado
+M17,19,"Validacao externa, selecao e teste independente",Planejado

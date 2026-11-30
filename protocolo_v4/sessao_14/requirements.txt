@@ -1,0 +1,12 @@
+numpy==2.4.6
+pandas==2.2.3
+scipy==1.16.3
+scikit-learn==1.6.1
+xgboost==3.4.1
+pyarrow==23.0.1
+joblib==1.6.0
+matplotlib==3.10.0
+umap-learn==0.5.12
+numba==0.64.0
+threadpoolctl==3.7.0
+tqdm==4.67.3

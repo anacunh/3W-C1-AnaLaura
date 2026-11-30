@@ -1,0 +1,11 @@
+ID,Problema,Evidencia,Solucao,Prioridade,Sessao
+D01,Concentracao amostral por poco,Classe 107: 1.85 pocos efetivos,Ponderacao moderada por classe e poco,Muito alta,15
+D02,Baixa representatividade da classe 2,299 janelas; 1.33 pocos efetivos,Ponderacao moderada e dados sinteticos,Alta,15 e 18
+D03,Heterogeneidade instrumental,Diferenca maxima de 77.49 pp,Imputacao alternativa e robustez instrumental,Alta,15 e 18
+D04,Mudanca de distribuicao,Spearman KS x F1: -0.7032,Atributos relativos e normalizacao robusta,Muito alta,15
+D05,Ponderacao excessiva,Peso maximo por classe: 592.80; classe-poco: 4050.79,Pesos moderados e limitados,Alta,15
+D06,Ablacao isolada insuficiente,Melhor F1 Macro: 0.2752,Engenharia de novos atributos,Muito alta,15
+D07,Dependencia amostral,Diferenca F1: 0.7200; overlap maximo: 92.91%,Preservar validacao independente por poco,Obrigatoria,15 a 19
+D08,Agrupamentos associados aos pocos,AMI poco: 0.5371; AMI classe: 0.2299,Representacoes menos dependentes do poco,Muito alta,15
+D09,Concentracao excessiva nos clusters,RED03 K=8: 97.21% em um cluster,Auditoria de extremos e transformacoes robustas,Alta,15
+D10,Eventos confundidos com normalidade,XGBoost ponderado: 68.34% das janelas de eventos,Classificacao binaria e hierarquica,Muito alta,15

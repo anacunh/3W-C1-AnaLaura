@@ -1,0 +1,9 @@
+Indicador,Objetivo,Justificativa
+F1 Macro medio,Maximizar,Metrica principal de comparacao
+Balanced Accuracy,Maximizar,Reconhecimento equilibrado das classes
+MCC,Maximizar,Consistencia global das predicoes
+"Recall classes 2, 4, 8 e 107",Maximizar,Reconhecimento das classes criticas
+Eventos como normal,Minimizar,Reducao dos falsos negativos binarios
+Falsos alarmes,Controlar,Avaliar compromisso com recall de eventos
+Pior F1 entre folds,Maximizar,Melhoria nos cenarios mais dificeis
+Variabilidade entre folds,Minimizar,Estabilidade entre grupos de pocos

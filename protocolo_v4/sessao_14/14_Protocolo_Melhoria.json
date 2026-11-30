@@ -1,0 +1,37 @@
+{
+    "sessao": 14,
+    "dataset": "3W 2.0.0",
+    "particionamento": "V4",
+    "cenario_referencia": "C",
+    "semente": 42,
+    "classes": [
+        0,
+        2,
+        4,
+        8,
+        102,
+        107,
+        108,
+        109
+    ],
+    "melhor_f1_macro_referencia": 0.2751716293424492,
+    "metrica_principal": "F1_Macro",
+    "folds_oficiais_preservados": true,
+    "particionamento_aleatorio_apenas_diagnostico": true,
+    "validacao_externa_acessada": false,
+    "teste_acessado": false,
+    "modelo_final_selecionado": false,
+    "deep_learning": {
+        "epocas_maximas_iniciais": 200,
+        "early_stopping": true,
+        "restaurar_melhores_pesos": true,
+        "curvas_aprendizagem": true,
+        "auditoria_antes_xai": true
+    },
+    "interpretabilidade": {
+        "shap": true,
+        "mapas_saliencia": true,
+        "integrated_gradients": true,
+        "grad_cam_1d_quando_aplicavel": true
+    }
+}
