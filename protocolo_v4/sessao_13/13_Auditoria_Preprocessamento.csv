@@ -1,0 +1,7 @@
+Fold,Pipeline,Janelas_treino,Janelas_validacao,Preditores,Ausentes_antes_treino,Ausentes_antes_validacao,Ausentes_depois_treino,Ausentes_depois_validacao,Medianas_verificadas,Indicadores_preservados,Status
+1,Somente imputacao,190681,113310,30,919645,996730,0,0,True,True,OK
+1,Imputacao + padronizacao,190681,113310,30,919645,996730,0,0,True,True,OK
+2,Somente imputacao,222863,81128,30,1156035,760340,0,0,True,True,OK
+2,Imputacao + padronizacao,222863,81128,30,1156035,760340,0,0,True,True,OK
+3,Somente imputacao,194438,109553,30,1757070,159305,0,0,True,True,OK
+3,Imputacao + padronizacao,194438,109553,30,1757070,159305,0,0,True,True,OK
